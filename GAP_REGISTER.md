@@ -10,7 +10,7 @@ final integration pass before hand-off.
   regex/PII utilities, and booted Express route/guard checks with Firebase and
   MongoDB stubbed).
 - `tuition-finder-client`: `npm run build` → **success**; one non-blocking Vite
-  warning about the ~542 kB bundle (Firebase SDK dominates it).
+  warning about the ~570 kB bundle (Firebase SDK dominates it).
 - `npm audit --omit=dev --audit-level=critical` → **no critical issues** in
   either app. Non-breaking `npm audit fix` was applied to both lockfiles.
   Remaining moderate/high advisories are transitive from Firebase JS SDK,
